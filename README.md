@@ -21,8 +21,6 @@ Models are trained on `2,000` samples from a source hospital (`Hospital A`) wher
 | Random Forest (`n_estimators=100, max_depth=6`) | 94.4% | 18.6% | 75.8 pp | 0.671 |
 | Logistic Regression (`L2`, default) | 94.0% | 24.4% | 69.6 pp | 0.588 |
 
-**Analytical Invariant Bayes Optimum (3 biomarkers only):** `80.99%` (`Φ(√0.77)`).
-
 ## Repository Structure
 
 ```text
